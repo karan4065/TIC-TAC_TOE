@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<title>Tic Tac Toe</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game" role="main" aria-label="Tic Tac Toe Game">
+    <h1>Tic Tac Toe</h1>
+    <div id="status" aria-live="polite" aria-atomic="true">Player X's turn</div>
+    <div id="board" role="grid" aria-label="Game board">
+      <button class="cell" role="gridcell" aria-label="Row 1, Column 1" data-index="0"></button>
+      <button class="cell" role="gridcell" aria-label="Row 1, Column 2" data-index="1"></button>
+      <button class="cell" role="gridcell" aria-label="Row 1, Column 3" data-index="2"></button>
+      <button class="cell" role="gridcell" aria-label="Row 2, Column 1" data-index="3"></button>
+      <button class="cell" role="gridcell" aria-label="Row 2, Column 2" data-index="4"></button>
+      <button class="cell" role="gridcell" aria-label="Row 2, Column 3" data-index="5"></button>
+      <button class="cell" role="gridcell" aria-label="Row 3, Column 1" data-index="6"></button>
+      <button class="cell" role="gridcell" aria-label="Row 3, Column 2" data-index="7"></button>
+      <button class="cell" role="gridcell" aria-label="Row 3, Column 3" data-index="8"></button>
+    </div>
+    <button id="resetBtn" type="button" aria-label="Reset game">Restart Game</button>
+  </main>
+
+ <script src="script.js"></script>
+</body>
+</html>
+
+ 
